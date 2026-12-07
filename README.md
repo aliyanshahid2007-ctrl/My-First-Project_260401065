@@ -6,3 +6,4 @@ This is my first GitHub repository created in ICT Lab.
 - Program: Electricsl Engineering
 - Date: 07,December,2026
 
+## Skills im learning
